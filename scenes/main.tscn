@@ -10,7 +10,7 @@
 
 [node name="Main" type="Node2D" unique_id=1894727320]
 script = ExtResource("1_0wfyh")
-snake_scene = ExtResource("2_tbgi4")
+segment_scene = ExtResource("2_tbgi4")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1816799241]
 position = Vector2(498, 529.865)
